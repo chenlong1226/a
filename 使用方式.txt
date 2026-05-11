@@ -1,0 +1,1 @@
+python js_scraper.py http://wxample.com
